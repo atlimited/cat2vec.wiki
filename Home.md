@@ -152,9 +152,14 @@ usertag 27
 
 
 text:train.log.txt
-```
-click	weekday	hour	bidid	timestamp	logtype	ipinyouid	useragent	IP	region	city	adexchange	domain	url	urlid	slotid	slotwidth	slotheight	slotvisibility	slotformat	slotprice	creative	bidprice	payprice	keypage	advertiser	usertag
-0	6	00	8a15b98c8f9e60d4f92aaab01acf52a4	20130606000104192	1	VhTVORqG36N6qMj	windows_chrome	114.100.37.*	106	117	1	lsxSl559Xql7FmMs	8c9742e63497713b97ac7e780a8f9a12	null	mm_30232185_2681382_11190685	950	90	0	1	0	23d6dade7ed21cea308205b37594003e	227	207	b2e35064f3549d447edbbdfb1f707c8c	3427	10063,10684,10083,13403,10059,10024,10048,10057,13678,10079,10006,10076,10075,13866,10052,10093,14273,10110
-0	6	00	5bd0cbeb2f82fb94e56b7dc2e6b77ec	20130606000104252	1	Vhkr1uaROqKsXmb	windows_ie	222.220.35.*	308	320	2	eSMvBpa0jqmUagk4JKTI	15b56f50bbaa689c91ccaf5ed7c97b48	null	352101708336	280	2	0	5	13606a7c541dcd9ca1948875a760bb31	238	72	d29e59bf0f7f8243858b8183f14d4412	3358	13800,10024
 
-```
+|click|weekday|hour|bidid|timestamp|logtype|ipinyouid|useragent|IP|region|city|adexchange|domain|url|urlid|slotid|slotwidth|slotheight|slotvisibility|slotformat|slotprice|creative|bidprice|payprice|keypage|advertiser|usertag|
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|0|6|00|8a15b98c8f9e60d4f92aaab01acf52a4|20130606000104192|1|VhTVORqG36N6qMj|windows_chrome|114.100.37.*|106|117|1|lsxSl559Xql7FmMs|8c9742e63497713b97ac7e780a8f9a12|null|mm_30232185_2681382_11190685|950|90|0|1|0|23d6dade7ed21cea308205b37594003e|227|207|b2e35064f3549d447edbbdfb1f707c8c|3427|10063,10684,10083,13403,10059,10024,10048,10057,13678,10079,10006,10076,10075,13866,10052,10093,14273,10110|
+|0|6|00|5bd0cbeb2f82fb94e56b7dc2e6b77ec|20130606000104252|1|Vhkr1uaROqKsXmb|windows_ie|222.220.35.*|308|320|2|eSMvBpa0jqmUagk4JKTI|15b56f50bbaa689c91ccaf5ed7c97b48|null|3521017083|336|280|2|0|5|13606a7c541dcd9ca1948875a760bb31|238|72|d29e59bf0f7f8243858b8183f14d4412|3358|13800,10024|
+|0|6|00|faf17eac9cabf1be598f4e75f40d501d|20130606000104253|1|VhL01pk8OTkW3Mc|windows_chrome|58.100.240.*|94|95|1|tK1NTu1YP5scFsf|e22930480589abcc1468854cb3403314|null|mm_10075660_3500949_11453278|950|90|0|1|0|d5cecca9a6cbd7a0a48110f1306b26d1|227|108|d29e59bf0f7f8243858b8183f14d4412|3358|10059,13866,10063,10111|
+
+
+
+
+
